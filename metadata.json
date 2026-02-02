@@ -1,0 +1,7 @@
+{
+  "name": "Cocoa Café Ops Powerhouse",
+  "description": "A comprehensive café operations management system for Cocoa Café, featuring daily checklists, coffee dial-in logs, recipe management, wastage tracking, and manager reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
